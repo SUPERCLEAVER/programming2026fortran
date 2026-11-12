@@ -12,3 +12,4 @@ program fact
     end don
     print *, "faktrrorial čísla n je:", factorial
 end program fact
+
